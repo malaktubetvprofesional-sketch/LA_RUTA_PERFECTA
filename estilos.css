@@ -1,0 +1,106 @@
+body {
+    background-color: #D9EEFF;
+    color: #245477;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    margin: 0;
+}
+
+header {
+    background-color: #245477;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+nav {
+    background-color: #FFD84D;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: #245477;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+main {
+    width: 80%;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+    border: 1px solid #FFD84D;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: #245477;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+.activo {
+    background-color: white;
+    padding: 10px;
+    border-radius: 5px;
+}
+.fondo-viaje {
+    background: white;
+    background-image: url("../imagenes/italia.jpg");
+    background-repeat: no-repeat;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #245477;
+    padding: 10px;
+    text-align: center;
+    vertical-align: middle;
+}
+.contenedor-viaje {
+    width: 80%;
+    height: auto;
+    min-width: 200px;
+    max-width: 1000px;
+    min-height: 100px;
+    max-height: 500px;
+
+    border: 2px solid #245477;
+    border-style: solid;
+    border-width: 2px;
+    border-color: #245477;
+    border-radius: 12px;
+
+    margin: 20px;
+    padding: 15px;
+}
+
+a:visited {
+    color: rgb(0, 42, 82);
+}
+
+a:hover {
+    color: orange;
+    text-decoration: underline;
+}
+
+a:active {
+    color: red;
+}
+
+/* COLORES */
+
+.colores-ejemplo {
+    color: rgb(36, 84, 119);
+    background-color: #D9EEFF;
+}
